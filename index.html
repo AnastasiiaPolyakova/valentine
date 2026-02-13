@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Для тебя ❤️</title>
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #ff9ecf, #ffcce6);
+  overflow: hidden;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  color: white;
+}
+
+.container {
+  position: relative;
+  top: 30%;
+  transform: translateY(-50%);
+}
+
+h1 {
+  font-size: 40px;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+}
+
+p {
+  font-size: 22px;
+  opacity: 0;
+  animation: fadeIn 5s forwards;
+  animation-delay: 2s;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background-color: white;
+  color: #ff4da6;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ffe6f2;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.heart {
+  position: absolute;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-10vh);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Для тебя ❤️</h1>
+  <p>Ты — мой самый любимый человек.  
+  Спасибо, что ты есть в моей жизни 💕</p>
+  <button onclick="showLove()">Нажми меня</button>
+</div>
+
+<script>
+function showLove() {
+  alert("Я люблю тебя бесконечно 💖");
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = Math.random() * 20 + 10 + "px";
+  heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+  document.body.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, 6000);
+}
+
+setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
