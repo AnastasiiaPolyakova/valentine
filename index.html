@@ -3,49 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <title>Для тебя ❤️</title>
+
+<!-- Подключаем шрифт Great Vibes -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
 <style>
 body {
   margin: 0;
   background: linear-gradient(to bottom, #ff9ecf, #ffcce6);
   overflow: hidden;
-  font-family: 'Arial', sans-serif;
   text-align: center;
   color: white;
+  font-family: 'Great Vibes', cursive;
 }
 
 .container {
-  position: relative;
-  top: 30%;
-  transform: translateY(-50%);
+  margin-top: 120px; /* Отступ сверху */
 }
 
 h1 {
-  font-size: 40px;
+  font-size: 60px;
+  margin-bottom: 30px;
   opacity: 0;
-  animation: fadeIn 3s forwards;
+  animation: fadeIn 2s forwards;
 }
 
 p {
-  font-size: 22px;
+  font-size: 38px;
+  line-height: 1.6;
+  white-space: pre-line;
   opacity: 0;
-  animation: fadeIn 5s forwards;
-  animation-delay: 2s;
+  animation: fadeIn 3s forwards;
+  animation-delay: 1s;
 }
 
 button {
-  padding: 15px 30px;
-  font-size: 18px;
+  display: block;
+  margin: 60px auto;
+  padding: 20px 50px;
+  font-size: 26px;
   border: none;
-  border-radius: 30px;
+  border-radius: 40px;
   background-color: white;
   color: #ff4da6;
   cursor: pointer;
-  margin-top: 20px;
   transition: 0.3s;
+  font-family: 'Great Vibes', cursive;
 }
 
 button:hover {
   background-color: #ffe6f2;
+  transform: scale(1.1);
 }
 
 @keyframes fadeIn {
@@ -72,15 +80,21 @@ button:hover {
 <body>
 
 <div class="container">
-  <h1>Для тебя ❤️</h1>
-  <p>Ты — мой самый любимый человек.  
-  Спасибо, что ты есть в моей жизни 💕</p>
+  <h1>С Днём Святого Валентина ❤️</h1>
+
+  <p>
+На День Святого Валентина, 
+Хочу нам просто пожелать, 
+Любить друг друга очень сильно, 
+И никогда не угасать.❤️🥰😘
+  </p>
+
   <button onclick="showLove()">Нажми меня</button>
 </div>
 
 <script>
 function showLove() {
-  alert("Я люблю тебя бесконечно 💖");
+  alert("Я тебя люблю, мой хороший ❤️❤️❤️");
 }
 
 function createHeart() {
@@ -88,7 +102,7 @@ function createHeart() {
   heart.classList.add("heart");
   heart.innerHTML = "❤️";
   heart.style.left = Math.random() * 100 + "vw";
-  heart.style.fontSize = Math.random() * 20 + 10 + "px";
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
   heart.style.animationDuration = Math.random() * 3 + 3 + "s";
   document.body.appendChild(heart);
 
